@@ -3268,3 +3268,19 @@ nav a:focus-visible::after {
     transition-duration: 0.01ms !important;
   }
 }
+
+.site-credit {
+  grid-column: 1 / -1;
+  justify-self: center;
+  color: rgba(242, 234, 219, .78);
+  font-size: .8125rem;
+  line-height: 1.6;
+  text-align: center;
+}
+.site-credit a {
+  color: var(--blue);
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.site-credit a:is(:hover, :focus-visible) { color: #fff; }
