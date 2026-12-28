@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /art-rebel-sample/
+Disallow: /site-build-portfolio/
+Disallow: /api/
 Sitemap: https://sitescovered.com/sitemap.xml
