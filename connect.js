@@ -17,6 +17,7 @@ window.sophieEndpoint='/api/sophie'
   try{
    const res=await fetch(form.action,{method:'POST',body:new URLSearchParams(new FormData(form)),signal:AbortSignal.timeout(15000)})
    if(!res.ok||!(await res.json()).received)throw Error()
+   document.dispatchEvent(new Event('sc-inquiry-received'))
    form.reset()
    form.replaceChildren(status)
    status.textContent='Thank you! Your inquiry is in our project inbox. We’ll reply by email.'
