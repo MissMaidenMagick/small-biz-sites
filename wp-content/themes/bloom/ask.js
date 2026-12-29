@@ -87,7 +87,7 @@ async function ask(raw,button=false){
  const has=re=>re.test(q)
  if(has(/\b(direct mail|every door direct mail|eddm|postcards?|mailers?|postal routes?|bulk mail|mailing campaign)\b/)){
   fitStep='';shopping=null
-  return reply('We design postcards, help select postal routes and coordinate printing and mailing through PikaPrint. EDDM can reach a neighborhood without a mailing list. Pricing depends on the routes, quantity and design. We can also quote QR tracking or a landing page. What area and date do you have in mind?','Request a direct mail quote',handoff('direct-mail'),['Book a free call'])
+  return reply('Our separate print studio, PikaPrint, handles direct mail postcards. We can help connect the postcard to your website with a QR code or a landing page.','See print options','/#pikaprint',['Start a project'])
  }
  const stage=fitStep
  fitStep=''
